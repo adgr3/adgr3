@@ -17,5 +17,3 @@ Otwarte narzędzia i dane dla języka polskiego: pomiary modeli, tokenizery i se
 
 - **[for-startups-public](https://github.com/adgr3/for-startups-public)**: katalog grantów, konkursów i akceleratorów. [Strona](https://for-startups.pages.dev/)
   <br>*A catalogue of grants, competitions and accelerators.*
-- **[otwarte-gminy-public](https://github.com/adgr3/otwarte-gminy-public)**: kod serwisu o finansach Pruszkowa. [Strona](https://pruszkow.otwartegminy.pl/)
-  <br>*Source code of a public-finance site for the town of Pruszków.*
