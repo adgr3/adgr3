@@ -17,3 +17,5 @@ Otwarte narzędzia i dane dla języka polskiego: pomiary modeli, tokenizery i se
 
 - **[for-startups-public](https://github.com/adgr3/for-startups-public)**: katalog grantów, konkursów i akceleratorów. [Strona](https://for-startups.pages.dev/)
   <br>*A catalogue of grants, competitions and accelerators.*
+- **[miasto-rozmow](https://github.com/adgr3/miasto-rozmow)**: agregator darmowych spotkań w Warszawie i okolicach: AI, biznes, NGO i miasto. [Strona](https://miasto-rozmow.pages.dev/) · [Hugging Face](https://huggingface.co/spaces/adegier/miasto-rozmow)
+  <br>*A free-events aggregator for Warsaw and nearby: AI, business, NGOs and the city.*
