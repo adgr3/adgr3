@@ -6,8 +6,8 @@ Otwarte narzędzia i dane dla języka polskiego: pomiary modeli, tokenizery i se
 
 ## Modele i tokenizery / Models and tokenizers
 
-- **[leaderboard-pl](https://github.com/adgr3/leaderboard-pl)**: 393 wyniki polskich i otwartych modeli, każdy ze źródłem i sumą kontrolną. [Tabela na żywo](https://huggingface.co/spaces/adegier/leaderboard-pl) · [dane](https://huggingface.co/datasets/adegier/leaderboard-pl-results)
-  <br>*393 results for Polish and open models, each with its source and checksum.*
+- **[leaderboard-pl](https://github.com/adgr3/leaderboard-pl)**: 421 wyników polskich i otwartych modeli, każdy ze źródłem i sumą kontrolną. [Tabela na żywo](https://huggingface.co/spaces/adegier/leaderboard-pl) · [dane](https://huggingface.co/datasets/adegier/leaderboard-pl-results)
+  <br>*421 results for Polish and open models, each with its source and checksum.*
 - **[tokenizer-tax-pl](https://github.com/adgr3/tokenizer-tax-pl)**: ile kosztuje zapisanie tekstu w 25 językach. Polski zużywa średnio o 72% więcej tokenów na słowo niż angielski. [Sprawdź swój język](https://huggingface.co/spaces/adegier/ile-tokenow-kosztuje-jezyk) · [dane](https://huggingface.co/datasets/adegier/tokenizer-fertility-pl)
   <br>*The token cost of 25 European languages. Polish needs on average 72% more tokens per word than English.*
 - **[tokenizatorex](https://github.com/adgr3/tokenizatorex)**: polski tokenizer napisany od zera w czystym Pythonie, razem z pomiarami. [Gotowe wersje](https://huggingface.co/SlayerLab/tokenizatorex-2.2-32k)
